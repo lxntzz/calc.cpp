@@ -1,4 +1,4 @@
-# calc.cpp
+# C++ Calc
 first project here in github i guess
 
 simple calculator program made using C++
