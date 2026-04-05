@@ -9,6 +9,12 @@ simple calculator program made using C++
 - Multiplication
 - Division
 
+## How to Run
+1. Compile the code:
+   g++ calc.cpp -o calc
+2. Run:
+   ./calc
+
 ## What I Learned
 - Variables
 - User input
